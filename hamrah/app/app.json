@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Hamrah",
+    "slug": "hamrah",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hamrah.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.hamrah.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "hamrah",
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Hamrah listens during the doctor visit to translate the conversation.",
+          "speechRecognitionPermission": "Hamrah turns speech into text so it can translate it."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Hamrah photographs letters and bills to explain them."
+        }
+      ]
+    ]
+  }
+}
